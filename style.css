@@ -1,0 +1,123 @@
+/* Global Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body layout */
+body {
+    min-height: 100vh;
+    background-color: moccasin;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+/* Container grid */
+.container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 24px;
+    list-style: none;
+    padding: 20px;
+    max-width: 1000px;
+}
+
+/* Card styling */
+.container li {
+    background-color: #fff;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+}
+
+.container li:hover {
+    transform: translateY(-5px);
+}
+
+/* Image styling */
+.container img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* Content inside each card */
+.content {
+    padding: 15px;
+}
+
+.content h2 {
+    font-size: 1.5rem;
+    color: #b22222;
+    margin-bottom: 10px;
+}
+
+.content p {
+    font-size: 0.95rem;
+    color: #333;
+    line-height: 1.4;
+}
+/* Contact Form Styling */
+.contact-form {
+    background-color: #fff8e7;
+    padding: 30px;
+    border-radius: 12px;
+    max-width: 600px;
+    margin: 40px auto;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    text-align: left;
+}
+
+.contact-form h2 {
+    text-align: center;
+    color: #b22222;
+    margin-bottom: 20px;
+    font-size: 1.8rem;
+}
+
+.contact-form label {
+    display: block;
+    margin-bottom: 8px;
+    color: #444;
+    font-weight: bold;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 12px 15px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-family: inherit;
+    background-color: #fff;
+    transition: border 0.3s ease;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    outline: none;
+    border-color: #d2691e;
+}
+
+/* Submit Button */
+.contact-form button {
+    background-color: #b22222;
+    color: #fff;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.contact-form button:hover {
+    background-color: #a11c1c;
+}
